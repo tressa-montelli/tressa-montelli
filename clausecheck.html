@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClauseCheck: AI-Assisted Contract Review | Tressa Montelli</title>
+<meta name="description" content="ClauseCheck: AI-Assisted Contract Review">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Tressa Montelli</a>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html#work">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class='wrap detail' tabindex="-1">
+<a href="index.html#work" class="back"><span aria-hidden="true">←</span>&nbsp; Selected work</a>
+<p class="kicker">Deployed prototype</p>
+<h1>ClauseCheck: AI-Assisted Contract Review</h1>
+<div style="width:100%; margin:15px auto o;">
+  <!-- Top image -->
+  <img src="review-summary.png"
+       alt="ClauseCheck review summary and contract overview"
+       style="width:100%; display:block; border-radius:8px;">
+
+  <!-- Bottom two images -->
+  <div style="display:flex; gap:12px; margin-top:12px; align-items:flex-start;">
+
+    <img src="human-review.png"
+         alt="ClauseCheck human review, missing provisions, and limitations"
+         style="width:calc(50% - 6px); border-radius:8px;">
+
+    <img src="clause-review.png"
+         alt="ClauseCheck clause-level review with evidence and source location"
+         style="width:calc(50% - 6px); border-radius:8px;">
+
+  </div>
+
+</div>
+
+
+  <p>
+    ClauseCheck is an AI-assisted contract review tool I built to identify key provisions, retrieve supporting contract language, and surface ambiguous, missing, or potentially significant terms for human review. The application uses a two-stage AI pipeline to separate evidence retrieval from relationship analysis, followed by deterministic Python logic that assigns final review statuses.
+  </p>
+
+  <p>
+    <strong>Tools:</strong> Python, Streamlit, OpenAI API, Pydantic, PyPDF, Pandas, ReportLab
+  </p>
+
+  <h2>Key Skills Demonstrated</h2>
+  <ul>
+    <li>Designed a two-stage LLM workflow separating full-contract evidence retrieval from downstream analysis</li>
+    <li>Used structured Pydantic outputs to capture findings, evidence locations, and classification signals</li>
+    <li>Moved final status classification into deterministic Python logic after testing exposed inconsistent model-generated labels</li>
+    <li>Tested cross-clause relationships, overrides, missing dependencies, and ambiguous contract language using synthetic evaluation cases</li>
+    <li>Implemented evidence traceability and human-review workflows for uncertain or potentially significant provisions</li>
+    <li>Built PDF and CSV reporting for both human-readable and structured review outputs</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <p>ClauseCheck is a portfolio prototype. AI-generated findings can be incomplete or inaccurate and require independent review.</p>
+  <p class="detail-links">
+    <a href="https://clausecheck-6tcjgmr6s6pk7htecxsfse.streamlit.app/"
+       target="_blank" rel="noopener noreferrer"
+       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none;">
+      View Live App
+    </a>
+
+    <a href="https://github.com/tressa-montelli/ClauseCheck"
+       target="_blank" rel="noopener noreferrer"
+       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none; margin-left:8px;">
+      View Source Code
+    </a>
+  </p>
+</main>
+<footer class="site-footer"><div class="wrap"><span>Tressa Montelli</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>

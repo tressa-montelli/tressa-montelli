@@ -1,211 +1,93 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tressa Montelli | Portfolio</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 20px;
-      line-height: 1.6;
-      color: #222;
-    }
-
-    h1, h2 {
-      color: #111;
-    }
-
-    .project {
-      border: 1px solid #ddd;
-      border-radius: 10px;
-      padding: 20px;
-      margin-top: 25px;
-      background: #fafafa;
-    }
-
-    a {
-      color: #0066cc;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tressa Montelli | Applied AI, Product Development, and Research</title>
+<meta name="description" content="I bring a healthcare and research perspective to building technology. My projects start with a practical question about how a tool could work better for the people using it.">
+<link rel="stylesheet" href="portfolio.css">
 </head>
-
 <body>
-  <h1>Tressa Montelli</h1>
-  <p>AI, data analysis, research, and technical projects.</p>
-
-<div class="project">
-  <h2>The Daily Grind</h2>
-  <p><strong>Featured project · Proprietary iOS product</strong></p>
-  <div style="display:flex; gap:12px; justify-content:center; align-items:flex-start;">
-    <img src="daily-grind-worksheet.png"
-         alt="The Daily Grind worksheet with a fictional user's workshop priorities and self-care tasks"
-         width="320" style="width:calc(50% - 6px); max-width:320px; border-radius:8px;">
-    <img src="daily-grind-morning.png"
-         alt="The Daily Grind Morning Briefing with a suggested first task and an afternoon calendar commitment"
-         width="320" style="width:calc(50% - 6px); max-width:320px; border-radius:8px;">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Tressa Montelli</a>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html#work">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav>
   </div>
-  <p>
-    The Daily Grind is a notebook-inspired iPhone planner that grew out of a worksheet I first kept on paper. It combines a daily worksheet with AI briefings for planning and reflection, plus optional news, interests, and learning topics. The product case study shows how a fictional calendar commitment shapes a briefing and how the Gmail and podcast previews work.
-  </p>
-  <p>
-    <strong>Tools</strong> · Swift, SwiftUI, SwiftData, Firebase, Google Cloud Run, Node.js, LLM APIs, Google Calendar API, and Gmail API
-  </p>
-  <h3>Key Skills Demonstrated</h3>
-  <ul>
-    <li>Independently designed, built, tested, and deployed the product and briefing service with AI-assisted development</li>
-    <li>Integrated authenticated cloud workflows, structured LLM responses, optional account integrations, and on-device podcast playback</li>
-    <li>Tested account isolation and briefing reliability with synthetic data, Firebase emulators, and signed iPhone builds</li>
-  </ul>
-  <h3>Product Walkthrough</h3>
-  <video controls playsinline preload="metadata" width="640" height="360"
-         poster="daily-grind-walkthrough-poster.png"
-         aria-label="The Daily Grind product walkthrough"
-         style="width:100%; max-width:640px; height:auto; aspect-ratio:16/9; display:block; margin:0 auto; border-radius:8px;">
-    <source src="daily-grind-walkthrough.mp4" type="video/mp4">
-    <a href="daily-grind-walkthrough.mp4">Open the 82-second walkthrough</a>
-  </video>
-  <p><a href="https://github.com/tressa-montelli/The-Daily-Grind">View the product case study</a></p>
-</div>
-
-<div class="project">
-  <h2>ClauseCheck: AI-Assisted Contract Review</h2>
-<div style="width:100%; margin:15px auto o;">
-  <!-- Top image -->
-  <img src="review-summary.png"
-       alt="ClauseCheck review summary and contract overview"
-       style="width:100%; display:block; border-radius:8px;">
-
-  <!-- Bottom two images -->
-  <div style="display:flex; gap:12px; margin-top:12px; align-items:flex-start;">
-
-    <img src="human-review.png"
-         alt="ClauseCheck human review, missing provisions, and limitations"
-         style="width:calc(50% - 6px); border-radius:8px;">
-
-    <img src="clause-review.png"
-         alt="ClauseCheck clause-level review with evidence and source location"
-         style="width:calc(50% - 6px); border-radius:8px;">
-
+</header>
+<main id="main" tabindex="-1">
+  <div class="wrap hero">
+    <p class="kicker">Applied AI · Product Development · Research</p>
+    <h1><span>Curiosity, turned into</span> <span>something useful.</span></h1>
+    <p class="hero-copy">I bring a healthcare and research perspective to building technology. My projects start with a practical question about how a tool could work better for the people using it.</p>
+    <ul class="links" aria-label="Profiles"><li><a href="https://github.com/tressa-montelli">GitHub <span aria-hidden="true">↗</span></a></li><li><a href="https://www.linkedin.com/in/tressa-montelli-8834a7224">LinkedIn <span aria-hidden="true">↗</span></a></li><li><a href="https://scholar.google.com/citations?user=iIzjCJ0AAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></li></ul>
   </div>
-
-</div>
-  
-
-  <p>
-    ClauseCheck is an AI-assisted contract review tool I built to identify key provisions, retrieve supporting contract language, and surface ambiguous, missing, or potentially significant terms for human review. The application uses a two-stage AI pipeline to separate evidence retrieval from relationship analysis, followed by deterministic Python logic that assigns final review statuses.
-  </p>
-
-  <p>
-    <strong>Tools:</strong> Python, Streamlit, OpenAI API, Pydantic, PyPDF, Pandas, ReportLab
-  </p>
-
-  <h3>Key Skills Demonstrated</h3>
-  <ul>
-    <li>Designed a two-stage LLM workflow separating full-contract evidence retrieval from downstream analysis</li>
-    <li>Used structured Pydantic outputs to capture findings, evidence locations, and classification signals</li>
-    <li>Moved final status classification into deterministic Python logic after testing exposed inconsistent model-generated labels</li>
-    <li>Tested cross-clause relationships, overrides, missing dependencies, and ambiguous contract language using synthetic evaluation cases</li>
-    <li>Implemented evidence traceability and human-review workflows for uncertain or potentially significant provisions</li>
-    <li>Built PDF and CSV reporting for both human-readable and structured review outputs</li>
-  </ul>
-
-  <p>
-    <a href="https://clausecheck-6tcjgmr6s6pk7htecxsfse.streamlit.app/"
-       target="_blank"
-       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none;">
-      View Live App
-    </a>
-
-    <a href="https://github.com/tressa-montelli/ClauseCheck"
-       target="_blank"
-       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none; margin-left:8px;">
-      View Source Code
-    </a>
-  </p>
-</div>
-  
-<div class="project">
-  <h2>StudySifter: AI-Assisted Scientific Literature Extraction</h2>
-
-  <img src="studysifter-preview.png"
-       alt="StudySifter scientific literature extraction application"
-       style="width:100%; border-radius:8px; margin-top:15px;">
-
-  <p>
-    StudySifter is an AI-assisted tool I built to extract consistent study characteristics from scientific research papers while preserving the source information needed for human review. Users can upload a PDF and receive structured study data along with supporting evidence, evidence locations, confidence levels, and ambiguity notes.
-  </p>
-
-  <p>
-    <strong>Tools:</strong> Python, Streamlit, Gemini API, Pydantic, Pandas
-  </p>
-
-  <h3>Key Skills Demonstrated</h3>
-  <ul>
-    <li>Integrated the Gemini API with a Python application for direct PDF processing</li>
-    <li>Defined structured LLM outputs using a Pydantic response schema</li>
-    <li>Validated and transformed model output into structured tabular data</li>
-    <li>Implemented source-grounding, uncertainty handling, and evidence traceability</li>
-    <li>Added retry and backoff logic for API errors and rate limits</li>
-    <li>Built and deployed an interactive Streamlit application with CSV export</li>
-  </ul>
-
-  <p>
-    <a href="https://studysifter-ng23jbnc4ixp587gq4ny2z.streamlit.app/"
-       target="_blank"
-       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none;">
-      View Live App
-    </a>
-
-    <a href="https://github.com/tressa-montelli/StudySifter"
-       target="_blank"
-       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none; margin-left:8px;">
-      View Source Code
-    </a>
-  </p>
-</div>
-  
-  <div class="project">
-  <h2>Spatial Analysis of Drug-Related Mortality and Naloxone Access in New York City</h2>
-
-  <img src="nyc-naloxone-map-prev.png" alt="Map of drug-related mortality and naloxone access in New York City" style="width:100%; border-radius:8px; margin-top:15px;">
-
-  <p>
-    This interactive GIS project examines the spatial relationship between drug-related mortality and naloxone accessibility across New York City ZIP codes. Using QGIS, NYC Department of Health mortality data, and publicly available naloxone distribution site data, I created a choropleth map of drug-related deaths alongside clustered naloxone access locations and accessibility buffers.
-  </p>
-<p>
-  <strong>Tools:</strong> QGIS, qgis2web, GitHub Pages, spatial joins, buffer analysis, choropleth mapping
-</p>
-
-<p>
-  <strong>Focus:</strong> Public health GIS, harm reduction access, spatial accessibility
-</p>
- 
-  <p>
-    <strong>Data sources:</strong> NYC Department of Health mortality data, NYC Health naloxone access data, and NYC ZIP code boundary data.
-  </p>
-    <h3>Key Skills Demonstrated</h3>
-<ul>
-  <li>Cleaned and joined public health data by ZIP code</li>
-  <li>Mapped drug-related mortality using choropleth symbology</li>
-  <li>Geocoded naloxone access locations into point data</li>
-  <li>Created accessibility buffers around naloxone distribution sites</li>
-  <li>Published an interactive web map using qgis2web and GitHub Pages</li>
-</ul>
-    <p>
-  <strong>Limitations:</strong> The mortality variable reflects drug-related deaths or poisoning and may not capture opioid-only overdose mortality. Naloxone availability data may also exclude informal or non-public distribution channels.
-</p>
-
-  <p>
-  <a href="nyc-naloxone-map/index.html" style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none;">
-    View Interactive Map
-  </a>
-</p>
-</div>
-
-  
+  <section class="wrap section" id="work" aria-labelledby="work-title">
+    <div class="section-head"><h2 id="work-title">Selected work</h2></div>
+    <article class="feature">
+      <div class="feature-media">
+        <img src="media/daily-grind-worksheet.webp" alt="The Daily Grind daily worksheet with sample priorities" width="1125" height="2436" decoding="async">
+        <img src="media/daily-grind-morning.webp" alt="The Daily Grind Morning Briefing with an example plan" width="1125" height="2436" decoding="async">
+      </div>
+      <div class="feature-copy">
+        <p class="kicker">Featured project · Private-beta candidate</p>
+        <h3>The Daily Grind</h3>
+        <p>A notebook-inspired iPhone planner that pairs a daily worksheet with personalized briefings for planning and reflection.</p>
+        <div class="feature-actions"><a class="primary" href="the-daily-grind.html">View case study</a><a href="the-daily-grind.html#walkthrough">Watch walkthrough <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <div class="grid">
+      <article class="card">
+        <img class="clausecheck-image" src="media/clausecheck.webp" width="552" height="300" loading="lazy" decoding="async" alt="ClauseCheck’s contract overview and evidence review">
+        <p class="kicker">Deployed prototype</p>
+        <h3>ClauseCheck</h3>
+        <p>AI-assisted contract review that surfaces ambiguous or missing provisions with supporting evidence.</p>
+        <ul class="links"><li><a href="clausecheck.html" aria-label="Explore ClauseCheck">Explore project</a></li><li><a href="https://clausecheck-6tcjgmr6s6pk7htecxsfse.streamlit.app/">Live app</a></li></ul>
+      </article>
+      <article class="card">
+        <img src="media/studysifter.webp" width="552" height="300" loading="lazy" decoding="async" alt="StudySifter’s scientific literature extraction interface">
+        <p class="kicker">Deployed prototype</p>
+        <h3>StudySifter</h3>
+        <p>Turns research PDFs into structured study data with source evidence and uncertainty visible for review.</p>
+        <ul class="links"><li><a href="studysifter.html" aria-label="Explore StudySifter">Explore project</a></li><li><a href="https://studysifter-ng23jbnc4ixp587gq4ny2z.streamlit.app/">Live app</a></li></ul>
+      </article>
+      <article class="card">
+        <img src="media/sharon-housing-trust.webp" width="552" height="300" loading="lazy" decoding="async" alt="Sharon Housing Trust website preview showing the homepage and navigation">
+        <p class="kicker">Website preview</p>
+        <h3>Sharon Housing Trust</h3>
+        <p>A public-facing site preview that makes local affordable housing information, projects, and resources easier to find.</p>
+        <ul class="links"><li><a href="sharon-housing-trust.html" aria-label="Explore Sharon Housing Trust">Explore project</a></li><li><a href="https://tressa-montelli.github.io/housing-site-preview-2026/">Website preview</a></li></ul>
+      </article>
+      <article class="card">
+        <img src="media/nyc-naloxone-access.webp" width="552" height="300" loading="lazy" decoding="async" alt="Interactive map of drug-related mortality and naloxone access across New York City">
+        <p class="kicker">Interactive research map</p>
+        <h3>NYC Naloxone Access</h3>
+        <p>An interactive QGIS analysis that maps drug-related mortality alongside access to naloxone across New York City.</p>
+        <ul class="links"><li><a href="nyc-naloxone-access.html" aria-label="Explore NYC Naloxone Access">Explore project</a></li><li><a href="nyc-naloxone-map/index.html">Open map</a></li></ul>
+      </article>
+    </div>
+  </section>
+  <section class="wrap section about" id="about" aria-labelledby="about-title">
+    <div>
+      <h2 id="about-title">About me</h2>
+      <p>Growing up with dyslexia and ADHD, I learned early on that the way something has traditionally been done isn't necessarily the way it works best for everyone. Adapting existing systems to work for me eventually became something I enjoyed rather than something I simply needed to do.</p>
+      <p>My curiosity about how things work, particularly how people think, behave, and interact with the world around them, led me to study psychology and biology. Through my experiences in healthcare and research, I became increasingly interested in how we can use what we learn to make a meaningful difference in people's lives.</p>
+      <p>What drew me to AI was the opportunity to approach that same interest from a different perspective. It gave me the ability to explore ideas and develop solutions that had previously been outside my technical capabilities.</p>
+      <p>Much of what I build stems from something I've experienced, observed, or questioned. I enjoy learning across disciplines and finding ways to make things more accessible, efficient, and useful to the people who need them.</p>
+    </div>
+    <div class="education">
+      <h3>Education</h3>
+      <dl><dt>Harvard University</dt><dd>Master’s in Biology</dd><dt>Pace University</dt><dd>BA in Psychology</dd></dl>
+    </div>
+  </section>
+  <section class="wrap section contact" id="contact" aria-labelledby="contact-title">
+    <div>
+      <h2 id="contact-title">Contact</h2>
+      <p class="contact-email"><a href="mailto:tressa.m.montelli@gmail.com">tressa.m.montelli@gmail.com</a></p>
+    </div>
+    <ul class="links" aria-label="Contact and research links"><li><a href="https://github.com/tressa-montelli">GitHub <span aria-hidden="true">↗</span></a></li><li><a href="https://www.linkedin.com/in/tressa-montelli-8834a7224">LinkedIn <span aria-hidden="true">↗</span></a></li><li><a href="https://scholar.google.com/citations?user=iIzjCJ0AAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></li></ul>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap"><span>Tressa Montelli</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
 </body>
 </html>
-

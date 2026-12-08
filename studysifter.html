@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudySifter: AI-Assisted Scientific Literature Extraction | Tressa Montelli</title>
+<meta name="description" content="StudySifter: AI-Assisted Scientific Literature Extraction">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Tressa Montelli</a>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html#work">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class='wrap detail' tabindex="-1">
+<a href="index.html#work" class="back"><span aria-hidden="true">←</span>&nbsp; Selected work</a>
+<p class="kicker">Deployed prototype</p>
+<h1>StudySifter: AI-Assisted Scientific Literature Extraction</h1>
+<img src="studysifter-preview.png"
+       alt="StudySifter scientific literature extraction application"
+       style="width:100%; border-radius:8px; margin-top:15px;">
+
+  <p>
+    StudySifter is an AI-assisted tool I built to extract consistent study characteristics from scientific research papers while preserving the source information needed for human review. Users can upload a PDF and receive structured study data along with supporting evidence, evidence locations, confidence levels, and ambiguity notes.
+  </p>
+
+  <p>
+    <strong>Tools:</strong> Python, Streamlit, Gemini API, Pydantic, Pandas
+  </p>
+
+  <h2>Key Skills Demonstrated</h2>
+  <ul>
+    <li>Integrated the Gemini API with a Python application for direct PDF processing</li>
+    <li>Defined structured LLM outputs using a Pydantic response schema</li>
+    <li>Validated and transformed model output into structured tabular data</li>
+    <li>Implemented source-grounding, uncertainty handling, and evidence traceability</li>
+    <li>Added retry and backoff logic for API errors and rate limits</li>
+    <li>Built and deployed an interactive Streamlit application with CSV export</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <p>The current prototype processes one paper at a time using a predefined extraction schema. Verify extracted values, evidence locations, and confidence ratings before using them in formal research.</p>
+  <p class="detail-links">
+    <a href="https://studysifter-ng23jbnc4ixp587gq4ny2z.streamlit.app/"
+       target="_blank" rel="noopener noreferrer"
+       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none;">
+      View Live App
+    </a>
+
+    <a href="https://github.com/tressa-montelli/StudySifter"
+       target="_blank" rel="noopener noreferrer"
+       style="display:inline-block; padding:10px 15px; background:#0066cc; color:white; border-radius:6px; text-decoration:none; margin-left:8px;">
+      View Source Code
+    </a>
+  </p>
+</main>
+<footer class="site-footer"><div class="wrap"><span>Tressa Montelli</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Grind | Tressa Montelli</title>
+<meta name="description" content="The Daily Grind">
+<link rel="stylesheet" href="portfolio.css">
+<script src="walkthrough.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Tressa Montelli</a>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html#work">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class='wrap detail' tabindex="-1">
+<a href="index.html#work" class="back"><span aria-hidden="true">←</span>&nbsp; Selected work</a>
+<p class="kicker">Proprietary iOS product · Private-beta candidate</p>
+<h1>The Daily Grind</h1>
+
+  <div style="display:flex; gap:12px; justify-content:center; align-items:flex-start;">
+    <img src="daily-grind-worksheet.png"
+         alt="The Daily Grind worksheet with a fictional user's workshop priorities and self-care tasks"
+         width="320" style="width:calc(50% - 6px); max-width:320px; border-radius:8px;">
+    <img src="daily-grind-morning.png"
+         alt="The Daily Grind Morning Briefing with a suggested first task and an afternoon calendar commitment"
+         width="320" style="width:calc(50% - 6px); max-width:320px; border-radius:8px;">
+  </div>
+  <p>
+    The Daily Grind is a notebook-inspired iPhone planner that grew out of a worksheet I first kept on paper. It combines a daily worksheet with AI briefings for planning and reflection, plus optional news, interests, and learning topics. The product case study shows how a fictional calendar commitment shapes a briefing and how the Gmail and podcast previews work.
+  </p>
+  <p>
+    <strong>Tools</strong> · Swift, SwiftUI, SwiftData, Firebase, Google Cloud Run, Node.js, LLM APIs, Google Calendar API, and Gmail API
+  </p>
+  <h2>Key Skills Demonstrated</h2>
+  <ul>
+    <li>Independently designed, built, tested, and deployed the product and briefing service with AI-assisted development</li>
+    <li>Integrated authenticated cloud workflows, structured LLM responses, optional account integrations, and on-device podcast playback</li>
+    <li>Tested account isolation and briefing reliability with synthetic data, Firebase emulators, and signed iPhone builds</li>
+  </ul>
+  <h2 id="walkthrough">Product walkthrough</h2>
+  <video id="walkthrough-video" controls muted playsinline preload="none" width="640" height="360"
+         poster="daily-grind-walkthrough-poster.png"
+         aria-label="The Daily Grind product walkthrough"
+         style="width:100%; max-width:640px; height:auto; aspect-ratio:16/9; display:block; margin:0 auto; border-radius:8px;">
+    <source src="daily-grind-walkthrough.mp4" type="video/mp4">
+    <track kind="captions" src="media/daily-grind-captions.vtt" srclang="en" label="English">
+    <a href="daily-grind-walkthrough.mp4">Open the 82-second walkthrough</a>
+  </video>
+  <div class="walkthrough-options">
+    <button type="button" id="walkthrough-sound" aria-controls="walkthrough-video" hidden>Enable sound</button>
+    <a href="daily-grind-walkthrough.mp4">Open the 82-second video directly</a>
+  </div>
+  <p id="walkthrough-status" role="status" hidden></p>
+  <script id="walkthrough-preview-captions" type="text/vtt">
+WEBVTT
+
+00:00:25.250 --> 00:00:30.300
+The neighborhood observatory’s opening its roof
+for a winter sky walk on Saturday.
+
+00:00:30.375 --> 00:00:33.625
+If the clouds clear, visitors can look for Jupiter.
+
+00:01:14.225 --> 00:01:19.375
+Before you call it a night, think of one thing
+that turned out easier than you expected.
+
+00:01:19.475 --> 00:01:21.550
+You don’t have to make it another task.
+  </script>
+  <p><a href="https://github.com/tressa-montelli/The-Daily-Grind">View the product case study</a></p>
+<details><summary>Read the walkthrough text</summary><ol><li><strong>The Daily Grind</strong> · A daily iPhone worksheet with personalized briefings for planning and reflection.</li><li><strong>Daily Worksheet</strong> · Star tasks to keep your priorities visible alongside the full checklist.</li><li><strong>Personalized Morning Briefings</strong> · AI uses tasks, recent worksheet activity, and optional calendar events to suggest priorities and a first step.</li><li><strong>Plan Around Calendar Events</strong> · Calendar events give the briefing context to suggest next steps that fit around your commitments.</li><li><strong>Morning Briefing Podcast</strong> · Development preview. Turn a finished briefing into a podcast.</li><li><strong>Podcast Playback</strong> · After voice setup, audio is generated on the iPhone. Replay saved episodes offline.</li><li><strong>Personalized News</strong> · Choose news subjects and get short summaries with source links alongside your daily plan.</li><li><strong>Interest Updates</strong> · Explore short updates and source links matched to the subjects you follow.</li><li><strong>Worksheet Calendar</strong> · See completed days and reopen past worksheets to pick up earlier work.</li><li><strong>Recurring Routines</strong> · Schedule tasks for specific weekdays and they appear on those days’ worksheets.</li><li><strong>Daily Scratch Paper</strong> · Keep notes and sketches with that day’s worksheet so you can find them later.</li><li><strong>Personalized Night Briefings</strong> · AI summarizes the day’s progress. Review outstanding work and choose what to add to tomorrow’s worksheet.</li><li><strong>Gmail Follow-Ups</strong> · Development preview. Opt in to see Gmail follow-ups in the Night Briefing and review them before adding them to tomorrow.</li><li><strong>Night Briefing Podcast</strong> · Listen to your day’s review.</li><li><strong>Night Podcast Playback</strong> · Review the day away from the screen. Pause, skip, or adjust playback speed.</li></ol></details>
+</main>
+<footer class="site-footer"><div class="wrap"><span>Tressa Montelli</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
