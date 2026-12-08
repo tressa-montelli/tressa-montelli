@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tressa Montelli | Portfolio</title>
   <style>
     body {
@@ -34,6 +35,40 @@
 <body>
   <h1>Tressa Montelli</h1>
   <p>AI, data analysis, research, and technical projects.</p>
+
+<div class="project">
+  <h2>The Daily Grind</h2>
+  <p><strong>Featured project · Proprietary iOS product</strong></p>
+  <div style="display:flex; gap:12px; justify-content:center; align-items:flex-start;">
+    <img src="daily-grind-worksheet.png"
+         alt="The Daily Grind worksheet with a fictional user's workshop priorities and self-care tasks"
+         width="320" style="width:calc(50% - 6px); max-width:320px; border-radius:8px;">
+    <img src="daily-grind-morning.png"
+         alt="The Daily Grind Morning Briefing with a suggested first task and an afternoon calendar commitment"
+         width="320" style="width:calc(50% - 6px); max-width:320px; border-radius:8px;">
+  </div>
+  <p>
+    The Daily Grind is a notebook-inspired iPhone planner that grew out of a worksheet I first kept on paper. It combines a daily worksheet with AI briefings for planning and reflection, plus optional news, interests, and learning topics. The product case study shows how a fictional calendar commitment shapes a briefing and how the Gmail and podcast previews work.
+  </p>
+  <p>
+    <strong>Tools</strong> · Swift, SwiftUI, SwiftData, Firebase, Google Cloud Run, Node.js, LLM APIs, Google Calendar API, and Gmail API
+  </p>
+  <h3>Key Skills Demonstrated</h3>
+  <ul>
+    <li>Independently designed, built, tested, and deployed the product and briefing service with AI-assisted development</li>
+    <li>Integrated authenticated cloud workflows, structured LLM responses, optional account integrations, and on-device podcast playback</li>
+    <li>Tested account isolation and briefing reliability with synthetic data, Firebase emulators, and signed iPhone builds</li>
+  </ul>
+  <h3>Product Walkthrough</h3>
+  <video controls playsinline preload="metadata" width="640" height="360"
+         poster="daily-grind-walkthrough-poster.png"
+         aria-label="The Daily Grind product walkthrough"
+         style="width:100%; max-width:640px; height:auto; aspect-ratio:16/9; display:block; margin:0 auto; border-radius:8px;">
+    <source src="daily-grind-walkthrough.mp4" type="video/mp4">
+    <a href="daily-grind-walkthrough.mp4">Open the 82-second walkthrough</a>
+  </video>
+  <p><a href="https://github.com/tressa-montelli/The-Daily-Grind">View the product case study</a></p>
+</div>
 
 <div class="project">
   <h2>ClauseCheck: AI-Assisted Contract Review</h2>
